@@ -1,1 +1,1 @@
-Bem-Vindo ao ##MasterERP Wiki.
+Bem-Vindo ao MasterERP Wiki.
